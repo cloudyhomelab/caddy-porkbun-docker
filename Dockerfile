@@ -1,7 +1,7 @@
 ARG CADDY_PORKBUN_VERSION="unknown"
 
 # Go cross-compiles, so build natively instead of under emulation
-FROM --platform=$BUILDPLATFORM caddy:2.11.9-builder-alpine@sha256:86e132d1d6db8850352b2dbc15f82a4cb25363ac305ee41e11405873e5931f37 AS builder
+FROM --platform=$BUILDPLATFORM caddy:2.11.9-builder-alpine@sha256:9b3b78b3c3217d80a9c3b1ed0bef225f88a08b13b6ab49d2acb9c25236ce2d8b AS builder
 
 ARG TARGETOS
 ARG TARGETARCH
